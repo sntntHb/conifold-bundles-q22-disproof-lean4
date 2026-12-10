@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234851-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4851)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) complete negative resolution of **Question 22** in E. Ballico, E. Gasparim, and F. Rubilar, *25 open questions about vector bundles and their moduli* (*Proyecciones Journal of Mathematics* 41(2), 2022, pp. 403–436, `arXiv:2106.06434`; `FORM-21832`, completely disjoint from PR `#3684` on Question 19), together with a bonus refutation of the lower bound in Gasparim–Köppe (2010, Theorem 5.3) for splitting type $j = 3$.
 
