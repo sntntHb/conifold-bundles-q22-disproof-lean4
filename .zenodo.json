@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Question 22 (Ballico–Gasparim–Rubilar 2022) and Gasparim–Köppe Theorem 5.3 Lower Bound on the Resolved Conifold $W_1$ in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) complete negative resolution of Question 22 in E. Ballico, E. Gasparim, and F. Rubilar, 25 open questions about vector bundles and their moduli (Proyecciones Journal of Mathematics 41(2), 2022, pp. 403–436, arXiv:2106.06434; FORM-21832, completely disjoint from PR #3684 on Question 19), together with a bonus refutation of the lower bound in Gasparim–Köppe (2010, Theorem 5.3) for splitting type $j = 3$.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2106.06434",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

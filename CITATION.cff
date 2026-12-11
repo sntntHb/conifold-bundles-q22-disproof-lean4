@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Question 22 (Ballico–Gasparim–Rubilar 2022) and Gasparim–Köppe Theorem 5.3 Lower Bound on the Resolved Conifold $W_1$ in Lean 4"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/conifold-bundles-q22-disproof-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
